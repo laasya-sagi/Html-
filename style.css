@@ -1,0 +1,111 @@
+/* p {
+    color: blue;
+}
+
+h2 {
+    color: black;
+}
+
+pre {
+    color: blueviolet;
+}
+
+
+body {
+    background-color: pink;
+}
+
+#name {
+
+    color: blue;
+    background-color: yellow;
+
+}
+
+.heading {
+    color: red;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+}
+
+p{
+    font-family: 'Times New Roman'
+}
+
+#one{
+    font-size:25px;
+}
+
+#two{
+    font-size:10px;
+} */
+
+/* div {
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius:50%;
+    padding:50px;
+    text-align:center;
+} */
+
+
+/* box model */
+
+/* *{
+    padding:0;
+    margin:0;
+    color:white;
+}
+
+#navbar{
+    height:60px;
+    background-color:#0f1111;
+}
+
+#logo{
+    color:#f08804;
+    font-size:25px;
+}
+
+button{
+    background-color:#f08804;
+}
+
+a{
+    margin-right:200px;
+    text-decoration:none;
+}
+
+.contentbox{
+    width: 100px;
+    height: 100px;
+    border:2px solid black;
+    display:inline-block
+}
+
+#content{
+        
+    height:700px
+
+}
+footer{
+    background-color:black;
+    text-align:center;
+} */
+
+
+/* position */
+
+div{
+    height:100px;
+    width:100px;
+    background-color:aqua;
+    border:2px solid black;
+    margin-right: 25px;
+    text-align:center;
+    display:inline-block;
+}
